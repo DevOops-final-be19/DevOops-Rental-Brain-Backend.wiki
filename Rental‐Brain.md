@@ -1,5 +1,3 @@
-Welcome to the DevOops-Rental-Brain-Backend wiki!
-
 1. 개요
 1-1. 목적 / 범위
 
