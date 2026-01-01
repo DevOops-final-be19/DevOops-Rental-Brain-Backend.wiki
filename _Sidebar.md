@@ -1,4 +1,4 @@
-## RentalBrain Wiki
+# RentalBrain Program Specification
 
 - [Home](Home)
 - [엔드 프로그램 사양서](엔드-프로그램-사양서)
