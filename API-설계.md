@@ -1,5 +1,3 @@
-# API 설계
-
 ## 1. API 설계 개요
 
 RentalBrain의 API는 **도메인 중심 + CQRS(Command / Query 분리)** 원칙을 따른다.
