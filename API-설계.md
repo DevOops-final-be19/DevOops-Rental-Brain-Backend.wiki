@@ -31,7 +31,7 @@ RentalBrain의 API는 **도메인 중심 + CQRS(Command / Query 분리)** 원칙
 |------|----|
 | GET | 조회(Query) |
 | POST | 생성(Command) |
-| PATCH | 상태 변경 / 부분 수정 |
+| PUT/PATCH | 상태 변경 / 부분 수정 |
 | DELETE | 삭제 (Soft Delete 포함) |
 
 ---
