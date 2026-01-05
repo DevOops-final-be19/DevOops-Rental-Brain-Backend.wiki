@@ -110,7 +110,6 @@ Method | Endpoint | 설명
 POST | /contracts | 계약 생성
 GET | /contracts | 계약 목록 조회
 GET | /contracts/{id} | 계약 상세 조회
-PATCH | /contracts/{id}/status | 계약 상태 변경
 PATCH | /contracts/{id}/terminate | 계약 해지
 GET | /contracts/summary | 계약 현황 요약
 
@@ -120,8 +119,8 @@ GET | /contracts/summary | 계약 현황 요약
 
 Method | Endpoint | 설명
 -- | -- | --
-POST | /approvals/{id}/approve | 결재 승인
-POST | /approvals/{id}/reject | 결재 반려
+PATCH | /approvals/approve | 결재 승인
+PATCH | /approvals/reject | 결재 반려
 GET | /approvals | 결재 목록 조회
 GET | /approvals/status | 내 결재 현황 조회
 
