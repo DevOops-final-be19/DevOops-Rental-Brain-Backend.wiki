@@ -1,6 +1,8 @@
-# RentalBrain Project Proposal
+# RentalBrain
 
-# RentalBrain Program Specification
+## [Project Proposal](Project-Proposal)
+
+## RentalBrain Program Specification
 
 [1. 개요](개요) <br/>
 [2. 기술 스택/환경](기술-스택-환경)<br/>
@@ -8,7 +10,7 @@
 [4. API 설계](API-설계)<br/>
 [5. 예외/로그/보안 정책](예외-로그-보안-정책)
 
-# RentalBrain CI/CD Plan
+## RentalBrain CI/CD Plan
 
 [1. 문서 개요](문서-개요) <br/>
 [2. 시스템 및 아키텍처 개요](시스템-및-아키텍처-개요)<br/>
