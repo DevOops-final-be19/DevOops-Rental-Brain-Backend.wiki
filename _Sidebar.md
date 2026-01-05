@@ -1,5 +1,7 @@
 # RentalBrain
 
+<br/>
+
 ## [Project Proposal](Project-Proposal)
 
 ## RentalBrain Program Specification
