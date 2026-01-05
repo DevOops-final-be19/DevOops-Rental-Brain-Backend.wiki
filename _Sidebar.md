@@ -8,5 +8,5 @@
 4. [API 설계](API-설계)
 5. [예외/로그/보안 정책](예외-로그-보안-정책)
 
-# RentalBrain CI/CD Proposal
+# RentalBrain CI/CD Plan
 
