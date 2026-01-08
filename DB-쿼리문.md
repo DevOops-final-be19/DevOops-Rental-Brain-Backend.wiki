@@ -1,10 +1,4 @@
 
-### DML
-
-<details>
-<summary>DDL</summary>
-<div markdown="1">
-
 ```
 
 SET FOREIGN_KEY_CHECKS = 0;
@@ -1893,8 +1887,3 @@ SET FOREIGN_KEY_CHECKS = 1;
 COMMIT;
 
 ```
-
-</div>
-</details>
-
----
